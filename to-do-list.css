@@ -1,0 +1,197 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BODY */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #121212;
+    color: #e0e0e0;
+    padding: 20px;
+    max-width: 700px;
+    margin: auto;
+}
+
+/* TÍTULO */
+.primeira-classe {
+    text-align: center;
+    padding: 16px;
+    margin-bottom: 25px;
+    border-radius: 10px;
+    background-color: #181818;
+    color: #cfcfcf;
+    font-weight: 500;
+    letter-spacing: 1px;
+}
+
+
+/* FORM */
+form {
+    background-color: #1e1e1e;
+    padding: 20px;
+    border-radius: 12px;
+    margin-bottom: 30px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.4);
+}
+
+#sub-titulo {
+    margin-bottom: 15px;
+    color: #90caf9;
+    text-align: center
+}
+
+
+/* LABEL + INPUT */
+label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+input[type="text"] {
+    width: 100%;
+    padding: 12px;
+    border-radius: 8px;
+    border: none;
+    background-color: #2a2a2a;
+    color: #ffffff;
+    margin-bottom: 16px;
+    font-size: 16px;
+}
+
+input::placeholder {
+    color: #aaa;
+}
+
+
+/* BOTÃO ADD (CENTRADO) */
+.addButton {
+    display: block;
+    margin: 0 auto;
+    background-color: #5f9aca;
+    color: white;
+    border: none;
+    padding: 12px 26px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.addButton:hover {
+    background-color: #1976d2;
+}
+
+
+
+/* TÍTULOS DAS LISTAS */
+h3 {
+    margin-bottom: 12px;
+}
+
+/* LISTAS */
+ul {
+    list-style: none;
+    margin-bottom: 30px;
+}
+
+/* ACTIVE TASKS */
+#myUL li {
+    background-color: #1f2933;
+    border-left: 5px solid #2196f3;
+}
+
+/* COMPLETED TASKS */
+#ul-completed li {
+    background-color: #1b2e1f;
+    border-left: 5px solid #4caf50;
+    color: #b2dfdb;
+}
+
+/* ITEM */
+li {
+    padding: 14px;
+    border-radius: 10px;
+    margin-bottom: 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.35);
+}
+
+/* TEXTO DA TAREFA */
+li span {
+    flex: 1;
+    word-break: break-word;
+}
+
+/* CONTAINER DOS BOTÕES */
+li div {
+    display: flex;
+    gap: 8px;
+}
+
+/* BOTÕES */
+li button {
+    padding: 7px 12px;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+    font-size: 13px;
+    white-space: nowrap;
+}
+
+/* DELETE */
+li button:first-of-type {
+    background-color: #e535c5;
+    color: white;
+}
+
+li button:first-of-type:hover {
+    background-color: #f00bc2;
+}
+
+/* DONE */
+li button:last-of-type {
+    background-color: #43a047;
+    color: white;
+}
+
+li button:last-of-type:hover {
+    background-color: #2e7d32;
+}
+
+/* RISCARE (FEEDBACK) */
+.completed {
+    text-decoration: line-through;
+    opacity: 0.6;
+}
+
+/* RESPONSIVIDADE */
+@media (max-width: 500px) {
+    li {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    li div {
+        width: 100%;
+        justify-content: flex-end;
+    }
+
+    .addButton {
+        width: 100%;
+    }
+}
+
+
+
+
+
+
+
+
+
